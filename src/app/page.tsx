@@ -122,7 +122,7 @@ export default function Home() {
     if (savedScore) {
       setBestScore(parseInt(savedScore, 10)); 
     } else {
-      setBestScore(null); // Si nunca has jugado este nivel, lo regresamos a null (guiones)
+      setBestScore(null);
     }
   }, [dificulty]);
 
