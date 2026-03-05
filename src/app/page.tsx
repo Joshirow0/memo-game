@@ -199,9 +199,10 @@ export default function Home() {
           
           <div className="flex gap-4 text-lg font-medium text-zinc-200">
             <div>Turnos: <span className="text-emerald-500 font-bold">{turns}</span></div>
-            {/* Si quieres que el récord sea por dificultad, esto requeriría separarlo después */}
             <div>Récord: <span className="text-amber-500 font-bold">{bestScore === null ? '-' : bestScore}</span></div>
           </div>
+
+          <button onClick={() => gameInit()} className={`px-4 py-2 rounded-md font-bold transition-colors bg-emerald-600 text-white`}>Reiniciar Juego</button>
 
           <div className="flex gap-2">
             <button onClick={() => gameInit('easy')} className={`px-4 py-2 rounded-md font-bold transition-colors ${dificulty === 'easy' ? 'bg-emerald-600 text-white' : 'bg-zinc-700 text-zinc-300 hover:bg-zinc-600'}`}>
